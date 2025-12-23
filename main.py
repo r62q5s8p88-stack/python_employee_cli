@@ -1,6 +1,6 @@
 from menu import main_menu, sort_filter_menu, edit_menu
 from actions import Actions
-from handlers import json_load, STAFF_FILE
+from handlers import json_load, STAFF_FILE, csv_export_employees
 from employee import Employees
 
 
@@ -108,6 +108,14 @@ def main():
                 continue
 
             run_action(action)
+
+        elif choice == 4:
+            success = csv_export_employees(actions.see_all_employees(), "employees.csv")
+
+            if not success:
+                print("Failed.")
+            else:
+                print("File exported as CSV")
 
         else:
             print("An error occured, try again!")

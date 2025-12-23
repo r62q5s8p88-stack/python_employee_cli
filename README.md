@@ -19,6 +19,7 @@ The program allows viewing, editing, filtering and analyzing employees stored in
     - Employee count per team
     - Average performance per team
     - Min and Max salary per team
+- Export to CSV
 
 
 ---

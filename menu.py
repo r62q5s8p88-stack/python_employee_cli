@@ -2,6 +2,7 @@ def main_menu():
     print("\n1. View all Employees")
     print("2. Edit an Employee")
     print("3. Sort or Filter employees")
+    print("4. Export employees CSV")
     print("0. Exit")
     try:
         return int(input("\nChoice: "))

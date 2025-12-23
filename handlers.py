@@ -52,3 +52,16 @@ def csv_load(filename):
 
     except FileNotFoundError:
         return []
+    
+
+def csv_export_employees(data, filename):
+    data = [emp.to_dict() for emp in data]
+    if not data:
+        return False
+    
+    fieldnames = data[0].keys()
+    with open(filename, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(data)
+    return True

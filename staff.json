@@ -1,0 +1,394 @@
+[
+    {
+        "name": "Philip Sjödin",
+        "age": 25,
+        "team": "IT",
+        "role": "Data Engineer",
+        "salary": 51603.0,
+        "performance": 78
+    },
+    {
+        "name": "Emmeli Warging",
+        "age": 26,
+        "team": "Event",
+        "role": "Event Manager",
+        "salary": 52504,
+        "performance": 83
+    },
+    {
+        "name": "Adam Karlsson",
+        "age": 29,
+        "team": "Warehouse",
+        "role": "Team Leader",
+        "salary": 38950,
+        "performance": 12
+    },
+    {
+        "name": "Sara Lindholm",
+        "age": 34,
+        "team": "Finance",
+        "role": "Financial Analyst",
+        "salary": 47200,
+        "performance": 90
+    },
+    {
+        "name": "Erik Johansson",
+        "age": 22,
+        "team": "Warehouse",
+        "role": "Logistics Assistant",
+        "salary": 28900,
+        "performance": 45
+    },
+    {
+        "name": "Anna Berg",
+        "age": 31,
+        "team": "HR",
+        "role": "HR Specialist",
+        "salary": 41800,
+        "performance": 60
+    },
+    {
+        "name": "Johan Nilsson",
+        "age": 41,
+        "team": "IT",
+        "role": "System Administrator",
+        "salary": 49800,
+        "performance": 20
+    },
+    {
+        "name": "Maria Ekström",
+        "age": 27,
+        "team": "Marketing",
+        "role": "Content Strategist",
+        "salary": 36250,
+        "performance": 80
+    },
+    {
+        "name": "Daniel Svensson",
+        "age": 36,
+        "team": "Sales",
+        "role": "Key Account Manager",
+        "salary": 55400,
+        "performance": 10
+    },
+    {
+        "name": "Elin Persson",
+        "age": 24,
+        "team": "Customer Support",
+        "role": "Support Agent",
+        "salary": 30100,
+        "performance": 95
+    },
+    {
+        "name": "Linus Andersson",
+        "age": 28,
+        "team": "IT",
+        "role": "Backend Developer",
+        "salary": 44200,
+        "performance": 15
+    },
+    {
+        "name": "Klara Holm",
+        "age": 33,
+        "team": "HR",
+        "role": "HR Business Partner",
+        "salary": 45900,
+        "performance": 40
+    },
+    {
+        "name": "Oscar Pettersson",
+        "age": 26,
+        "team": "Marketing",
+        "role": "Digital Marketer",
+        "salary": 34800,
+        "performance": 85
+    },
+    {
+        "name": "Matilda Jonsson",
+        "age": 31,
+        "team": "Finance",
+        "role": "Controller",
+        "salary": 48650,
+        "performance": 25
+    },
+    {
+        "name": "Viktor Larsson",
+        "age": 38,
+        "team": "Warehouse",
+        "role": "Operations Manager",
+        "salary": 41200,
+        "performance": 70
+    },
+    {
+        "name": "Emma Karlén",
+        "age": 24,
+        "team": "Customer Support",
+        "role": "Support Agent",
+        "salary": 29500,
+        "performance": 90
+    },
+    {
+        "name": "Sebastian Nyström",
+        "age": 35,
+        "team": "IT",
+        "role": "DevOps Engineer",
+        "salary": 52800,
+        "performance": 10
+    },
+    {
+        "name": "Josefin Wallin",
+        "age": 29,
+        "team": "Sales",
+        "role": "Sales Executive",
+        "salary": 39700,
+        "performance": 55
+    },
+    {
+        "name": "Anton Berglund",
+        "age": 41,
+        "team": "Warehouse",
+        "role": "Shift Supervisor",
+        "salary": 36800,
+        "performance": 30
+    },
+    {
+        "name": "Nathalie Ek",
+        "age": 27,
+        "team": "Event",
+        "role": "Event Coordinator",
+        "salary": 33400,
+        "performance": 80
+    },
+    {
+        "name": "Marcus Hellström",
+        "age": 34,
+        "team": "IT",
+        "role": "Frontend Developer",
+        "salary": 43200,
+        "performance": 20
+    },
+    {
+        "name": "Sofia Lindqvist",
+        "age": 22,
+        "team": "Customer Support",
+        "role": "Junior Support",
+        "salary": 27200,
+        "performance": 95
+    },
+    {
+        "name": "Pontus Ahlgren",
+        "age": 39,
+        "team": "Finance",
+        "role": "Senior Accountant",
+        "salary": 51200,
+        "performance": 15
+    },
+    {
+        "name": "Felicia Norén",
+        "age": 25,
+        "team": "Marketing",
+        "role": "Social Media Manager",
+        "salary": 32900,
+        "performance": 88
+    },
+    {
+        "name": "Robin Ström",
+        "age": 30,
+        "team": "Sales",
+        "role": "Account Manager",
+        "salary": 42100,
+        "performance": 45
+    },
+    {
+        "name": "Ida Sjöberg",
+        "age": 28,
+        "team": "HR",
+        "role": "Recruiter",
+        "salary": 38100,
+        "performance": 65
+    },
+    {
+        "name": "Fredrik Lund",
+        "age": 44,
+        "team": "Warehouse",
+        "role": "Logistics Planner",
+        "salary": 40200,
+        "performance": 35
+    },
+    {
+        "name": "Alva Månsson",
+        "age": 23,
+        "team": "Event",
+        "role": "Event Assistant",
+        "salary": 26800,
+        "performance": 92
+    },
+    {
+        "name": "Hampus Öberg",
+        "age": 37,
+        "team": "IT",
+        "role": "Data Analyst",
+        "salary": 48900,
+        "performance": 18
+    },
+    {
+        "name": "Therese Blom",
+        "age": 32,
+        "team": "Finance",
+        "role": "Payroll Specialist",
+        "salary": 37500,
+        "performance": 50
+    },
+    {
+        "name": "Niklas Rosén",
+        "age": 46,
+        "team": "Sales",
+        "role": "Sales Director",
+        "salary": 61200,
+        "performance": 5
+    },
+    {
+        "name": "Maja Forsberg",
+        "age": 26,
+        "team": "Marketing",
+        "role": "SEO Specialist",
+        "salary": 34400,
+        "performance": 82
+    },
+    {
+        "name": "David Palm",
+        "age": 29,
+        "team": "IT",
+        "role": "QA Engineer",
+        "salary": 39800,
+        "performance": 60
+    },
+    {
+        "name": "Caroline Eng",
+        "age": 35,
+        "team": "HR",
+        "role": "HR Manager",
+        "salary": 52100,
+        "performance": 22
+    },
+    {
+        "name": "Alexander Wikström",
+        "age": 27,
+        "team": "Warehouse",
+        "role": "Inventory Controller",
+        "salary": 34100,
+        "performance": 75
+    },
+    {
+        "name": "Ebba Håkansson",
+        "age": 24,
+        "team": "Customer Support",
+        "role": "Support Agent",
+        "salary": 28900,
+        "performance": 93
+    },
+    {
+        "name": "Patrik Eklund",
+        "age": 42,
+        "team": "IT",
+        "role": "Solutions Architect",
+        "salary": 58700,
+        "performance": 8
+    },
+    {
+        "name": "Linda Åström",
+        "age": 31,
+        "team": "Finance",
+        "role": "Business Analyst",
+        "salary": 46300,
+        "performance": 28
+    },
+    {
+        "name": "Isak Björn",
+        "age": 34,
+        "team": "Sales",
+        "role": "B2B Sales Specialist",
+        "salary": 44800,
+        "performance": 40
+    },
+    {
+        "name": "Johanna Sten",
+        "age": 29,
+        "team": "Event",
+        "role": "Project Coordinator",
+        "salary": 35600,
+        "performance": 68
+    },
+    {
+        "name": "Kevin Nord",
+        "age": 21,
+        "team": "Warehouse",
+        "role": "Warehouse Assistant",
+        "salary": 25400,
+        "performance": 98
+    },
+    {
+        "name": "Amanda Rydberg",
+        "age": 36,
+        "team": "Marketing",
+        "role": "Brand Manager",
+        "salary": 49700,
+        "performance": 18
+    },
+    {
+        "name": "Simon Falk",
+        "age": 33,
+        "team": "IT",
+        "role": "Cloud Engineer",
+        "salary": 51900,
+        "performance": 12
+    },
+    {
+        "name": "Rebecka Jansson",
+        "age": 27,
+        "team": "HR",
+        "role": "People Operations",
+        "salary": 36900,
+        "performance": 72
+    },
+    {
+        "name": "Tobias Kihl",
+        "age": 40,
+        "team": "Finance",
+        "role": "Finance Manager",
+        "salary": 55800,
+        "performance": 14
+    },
+    {
+        "name": "Julia Sund",
+        "age": 25,
+        "team": "Customer Support",
+        "role": "Support Agent",
+        "salary": 30200,
+        "performance": 89
+    },
+    {
+        "name": "Rasmus Engström",
+        "age": 38,
+        "team": "Sales",
+        "role": "Regional Sales Manager",
+        "salary": 53600,
+        "performance": 16
+    },
+    {
+        "name": "Elvira Nordin",
+        "age": 28,
+        "team": "Event",
+        "role": "Production Planner",
+        "salary": 38400,
+        "performance": 58
+    },
+    {
+        "name": "Stina Kempe",
+        "age": 25,
+        "team": "Management",
+        "role": "Head of Security",
+        "salary": 63000,
+        "performance": 78
+    }
+]
